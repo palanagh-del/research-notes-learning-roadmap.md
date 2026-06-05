@@ -20,7 +20,9 @@ I am interested in how people understand, trust, and use AI systems. My focus is
 
 ## Project direction
 
-My first project direction is to study how AI-generated explanations can be evaluated across clarity, accuracy, reasoning quality, risk awareness, and user understanding.
+My first project direction is to study how AI-generated explanations can be evaluated across clarity, accuracy, reasoning quality, risk awareness, source grounding, and user understanding.
+
+I plan to begin with small experiments using financial explanation tasks because personal finance is a domain where users often face complex, high-stakes decisions. Over time, I want to connect this work with retrieval-augmented generation, evaluation checklists, and simple user-facing prototypes.
 
 ## Long-term direction
 
